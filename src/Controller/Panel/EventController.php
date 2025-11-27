@@ -16,4 +16,13 @@ final class EventController extends AbstractController
             'path' => 'src/Controller/Panel/EventController.php',
         ]);
     }
+
+    #[Route('/panel/events/{event}', name: '_show')]
+    public function show(string $event): JsonResponse
+    {
+        return $this->json([
+            'message' => 'Event: ' . $event,
+            'path' => 'src/Controller/Panel/EventController.php',
+        ]);
+    }
 }
